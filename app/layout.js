@@ -1,4 +1,4 @@
-export const metadata = { title: "Hello, World" };
+export const metadata = { title: "TabNews — Em construção" };
 
 export default function RootLayout({ children }) {
   return (
