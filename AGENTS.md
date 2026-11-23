@@ -12,6 +12,7 @@ Clone of https://tabnews.com.br built for the https://curso.dev course, develope
 - `npm run build` — production build
 - `npm start` — serve the production build
 - `npm run lint` — run ESLint (flat config in `eslint.config.mjs`, using `eslint-config-next/core-web-vitals`)
+- `npm run format` — format with Prettier (`npm run format:check` only checks); `eslint-config-prettier` keeps ESLint from flagging formatting
 
 ## Structure
 
