@@ -11,6 +11,7 @@ Clone of https://tabnews.com.br built for the https://curso.dev course, develope
 - `npm run dev` — start dev server
 - `npm run build` — production build
 - `npm start` — serve the production build
+- `npm run lint` — run ESLint (flat config in `eslint.config.mjs`, using `eslint-config-next/core-web-vitals`)
 
 ## Structure
 

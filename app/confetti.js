@@ -13,11 +13,9 @@ export default function Confetti() {
   const [done, setDone] = useState(false);
 
   useEffect(() => {
+    // Com reduced motion, não registra nada: `size` fica null e nada é renderizado.
     if (done) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      setDone(true);
-      return;
-    }
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
     function updateSize() {
       setSize({ width: window.innerWidth, height: window.innerHeight });
