@@ -1,15 +1,21 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, type CSSProperties } from "react";
 import dynamic from "next/dynamic";
 
 // Carregado sob demanda: tira o react-confetti do bundle crítico da página.
 const ReactConfetti = dynamic(() => import("react-confetti"), { ssr: false });
 
-const CONFETTI_STYLE = { position: "fixed", inset: 0, pointerEvents: "none" };
+const CONFETTI_STYLE: CSSProperties = {
+  position: "fixed",
+  inset: 0,
+  pointerEvents: "none",
+};
 
 export default function Confetti() {
-  const [size, setSize] = useState(null);
+  const [size, setSize] = useState<{ width: number; height: number } | null>(
+    null,
+  );
   const [done, setDone] = useState(false);
 
   useEffect(() => {
