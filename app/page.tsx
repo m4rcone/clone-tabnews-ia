@@ -1,10 +1,12 @@
+import type { CSSProperties } from "react";
+
 import Confetti from "./confetti";
 
 export const revalidate = 60;
 
 const TABNEWS_URL = "https://www.tabnews.com.br";
 
-async function getPublishedContentsCount() {
+async function getPublishedContentsCount(): Promise<number | null> {
   try {
     const response = await fetch(
       `${TABNEWS_URL}/api/v1/contents?strategy=new&per_page=1`,
@@ -19,7 +21,7 @@ async function getPublishedContentsCount() {
   }
 }
 
-const MAIN_STYLE = {
+const MAIN_STYLE: CSSProperties = {
   maxWidth: 640,
   margin: "0 auto",
   padding: "64px 16px",
@@ -27,7 +29,7 @@ const MAIN_STYLE = {
   textAlign: "center",
 };
 
-const LEAD_STYLE = { fontSize: "1.125rem", lineHeight: 1.6 };
+const LEAD_STYLE: CSSProperties = { fontSize: "1.125rem", lineHeight: 1.6 };
 
 export default async function Page() {
   const count = await getPublishedContentsCount();
