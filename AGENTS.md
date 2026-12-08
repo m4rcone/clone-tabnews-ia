@@ -13,6 +13,7 @@ Clone of https://tabnews.com.br built for the https://curso.dev course, develope
 - `npm start` — serve the production build
 - `npm run lint` — run ESLint (flat config in `eslint.config.mjs`, using `eslint-config-next/core-web-vitals` and `eslint-config-next/typescript`)
 - `npm run typecheck` — generate Next.js route types and run `tsc --noEmit`
+- `npm test` — run `next build`, then Vitest (`vitest.config.mts`); `tests/global-setup.ts` starts `next start` on a free port before the tests and stops it afterwards. Tests live in `tests/**/*.test.ts` and read the server URL with `inject("baseUrl")`
 - `npm run format` — format with Prettier (`npm run format:check` only checks); `eslint-config-prettier` keeps ESLint from flagging formatting
 
 ## Structure
