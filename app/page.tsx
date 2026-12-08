@@ -37,7 +37,7 @@ export default async function Page() {
   return (
     <main style={MAIN_STYLE}>
       <Confetti />
-      <h1>Em manutenção 🚧</h1>
+      <h1>Em construção 🚧</h1>
       <p style={LEAD_STYLE}>
         Estamos nesse exato momento reconstruindo o TabNews, uma lugar na
         internet para quem trabalha com tecnologia e precisa consumir conteúdos
